@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALANYA PHOTO SHOP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;400;500;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="video-container">
+            <!-- Local video file -->
+            <video autoplay muted playsinline id="bg-video"
+                poster="https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80">
+                <source src="assets/video/video1.mp4" type="video/mp4">
+                Tarayıcınız video etiketini desteklemiyor.
+            </video>
+            <div class="overlay"></div>
+            <div id="play-button-overlay"
+                style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 5; cursor: pointer;">
+                <svg width="80" height="80" viewBox="0 0 24 24" fill="white" style="opacity: 0.8;">
+                    <path d="M8 5v14l11-7z" />
+                </svg>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <div class="logo"></div>
+        </nav>
+
+        <div class="center-menu">
+            <div class="hero-actions">
+                <a class="hero-btn" href="#">PORTFOLYO</a>
+                <a class="hero-btn" href="#">REZERVASYON</a>
+                <a class="hero-btn" href="mailto:foto_alanya@gmail.com">İLETİŞİM</a>
+            </div>
+        </div>
+
+        <!-- Minimal splash page: hero with links to other pages -->
+    </header>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
